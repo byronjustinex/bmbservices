@@ -1,2 +1,1 @@
-# bmbservices
-BMB SERVICES 
+BMB SERVICES is a Telegram bot backed by Cloudflare Workers that helps users manage mailbox addresses, view their inbox, and compose emails from Telegram. It connects Telegram commands and buttons to mailbox services through a lightweight serverless Worker.
